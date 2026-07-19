@@ -152,5 +152,3 @@ A：**刚性事务**（2PC/XA）追求 **ACID 强一致**，靠**长时间锁资
 - ✅ **加分**：能把四种模式**归位到前面的原理**——AT/XA 是二阶段家族（[11-2pc-3pc](11-2pc-3pc.md)）、TCC 是业务层二阶段（[12-tcc](12-tcc.md)）、Saga 是补偿链（[14-saga](14-saga.md)），并指出 **AT ≈ 演进版 2PC**（一阶段即提交 + 全局锁替代长期 DB 锁）。
 - ✅ **加分**：点出**选型的元原则**——**能不用分布式事务就不用**（很多"分布式事务需求"其实是服务边界拆错了，聚合到一个本地事务即可解决）、**能最终一致就别强一致**。面试时先反问"这个场景真需要分布式事务吗"，比直接背四种模式高一档。
 - 🔗 上游原理：二阶段/XA → [11-2pc-3pc](11-2pc-3pc.md)；TCC → [12-tcc](12-tcc.md)；可靠消息 → [13-reliable-message](13-reliable-message.md)；Saga → [14-saga](14-saga.md)；BASE/一致性模型 → [03-consistency-models](03-consistency-models.md)；幂等（补偿/消费必备）→ [19-idempotency](19-idempotency.md)。框架落地（Seata 接入 Spring Cloud）见 [`../spring-learning/07-spring-cloud`](../spring-learning/07-spring-cloud)。
-</content>
-</invoke>
