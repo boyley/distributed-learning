@@ -14,58 +14,58 @@
 ### 一阶段 · 理论基石
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 01 | [分布式系统概览与八大谬误](01-overview-fallacies.md) | 什么是分布式、8 谬误、网络/时钟/进程不可靠 | 📕Ch.8 | ⬜ |
-| 02 | [CAP 定理](02-cap.md) | C/A/P 三选二、CP vs AP、常见误读 | 🌐 | ⬜ |
-| 03 | [BASE 与一致性模型](03-consistency-models.md) | BASE、强/弱/最终、线性/因果/顺序一致性 | 📕Ch.9 | ⬜ |
-| 04 | [时间与时钟](04-time-and-clocks.md) | 物理时钟问题、Lamport 逻辑时钟、向量时钟、TrueTime/HLC | 📕Ch.8 | ⬜ |
+| 01 | [分布式系统概览与八大谬误](01-overview-fallacies.md) | 什么是分布式、8 谬误、网络/时钟/进程不可靠 | 📕Ch.8 | ✅ |
+| 02 | [CAP 定理](02-cap.md) | C/A/P 三选二、CP vs AP、常见误读 | 🌐 | ✅ |
+| 03 | [BASE 与一致性模型](03-consistency-models.md) | BASE、强/弱/最终、线性/因果/顺序一致性 | 📕Ch.9 | ✅ |
+| 04 | [时间与时钟](04-time-and-clocks.md) | 物理时钟问题、Lamport 逻辑时钟、向量时钟、TrueTime/HLC | 📕Ch.8 | ✅ |
 
 ### 二阶段 · 共识与复制
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 05 | [复制 Replication](05-replication.md) | 主从/多主/无主、同步异步、复制延迟三问题 | 📕Ch.5 | ⬜ |
-| 06 | [Paxos 算法](06-paxos.md) | Basic Paxos 角色/两阶段、Multi-Paxos | 📄 | ⬜ |
-| 07 | [Raft 算法](07-raft.md) | 选主、日志复制、安全性、成员变更 | 📄 | ⬜ |
-| 08 | [ZAB 协议](08-zab.md) | ZooKeeper 崩溃恢复 + 原子广播、vs Raft | 📄 | ⬜ |
-| 09 | [Gossip 协议](09-gossip.md) | 最终一致传播、反熵、适用 | 🌐 | ⬜ |
-| 10 | [分区与分片 Partitioning](10-partitioning.md) | 范围/哈希分区、rebalancing、路由 | 📕Ch.6 | ⬜ |
+| 05 | [复制 Replication](05-replication.md) | 主从/多主/无主、同步异步、复制延迟三问题 | 📕Ch.5 | ✅ |
+| 06 | [Paxos 算法](06-paxos.md) | Basic Paxos 角色/两阶段、Multi-Paxos | 📄 | ✅ |
+| 07 | [Raft 算法](07-raft.md) | 选主、日志复制、安全性、成员变更 | 📄 | ✅ |
+| 08 | [ZAB 协议](08-zab.md) | ZooKeeper 崩溃恢复 + 原子广播、vs Raft | 📄 | ✅ |
+| 09 | [Gossip 协议](09-gossip.md) | 最终一致传播、反熵、适用 | 🌐 | ✅ |
+| 10 | [分区与分片 Partitioning](10-partitioning.md) | 范围/哈希分区、rebalancing、路由 | 📕Ch.6 | ✅ |
 
 ### 三阶段 · 分布式事务
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 11 | [分布式事务与 2PC/3PC](11-2pc-3pc.md) | 原子提交、协调者阻塞、3PC 改进 | 📕Ch.9 | ⬜ |
-| 12 | [TCC](12-tcc.md) | Try-Confirm-Cancel、空回滚/悬挂/幂等 | 🌐 | ⬜ |
-| 13 | [本地消息表与事务消息](13-reliable-message.md) | 可靠消息最终一致、RocketMQ 事务消息 | 🌐 | ⬜ |
-| 14 | [Saga 模式](14-saga.md) | 长事务补偿、编排 vs 协同 | 🌐 | ⬜ |
-| 15 | [Seata 与事务选型](15-seata-selection.md) | AT/TCC/Saga/XA、各方案选型对比 | 🌐 | ⬜ |
+| 11 | [分布式事务与 2PC/3PC](11-2pc-3pc.md) | 原子提交、协调者阻塞、3PC 改进 | 📕Ch.9 | ✅ |
+| 12 | [TCC](12-tcc.md) | Try-Confirm-Cancel、空回滚/悬挂/幂等 | 🌐 | ✅ |
+| 13 | [本地消息表与事务消息](13-reliable-message.md) | 可靠消息最终一致、RocketMQ 事务消息 | 🌐 | ✅ |
+| 14 | [Saga 模式](14-saga.md) | 长事务补偿、编排 vs 协同 | 🌐 | ✅ |
+| 15 | [Seata 与事务选型](15-seata-selection.md) | AT/TCC/Saga/XA、各方案选型对比 | 🌐 | ✅ |
 
 ### 四阶段 · 基础组件
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 16 | [分布式 ID](16-distributed-id.md) | UUID/号段/雪花/Redis、时钟回拨 | 🌐 | ⬜ |
-| 17 | [分布式锁](17-distributed-lock.md) | Redis/Redlock/ZK/etcd 对比、看门狗、误删 | 🌐 | ⬜ |
-| 18 | [一致性哈希](18-consistent-hashing.md) | 哈希环、虚拟节点、雪崩、应用 | 🌐 | ⬜ |
-| 19 | [幂等性设计](19-idempotency.md) | token/唯一约束/状态机/去重表、场景 | 🌐 | ⬜ |
-| 20 | [分布式选主](20-leader-election.md) | Leader Election、ZK/etcd/Raft 实现 | 🌐 | ⬜ |
+| 16 | [分布式 ID](16-distributed-id.md) | UUID/号段/雪花/Redis、时钟回拨 | 🌐 | ✅ |
+| 17 | [分布式锁](17-distributed-lock.md) | Redis/Redlock/ZK/etcd 对比、看门狗、误删 | 🌐 | ✅ |
+| 18 | [一致性哈希](18-consistent-hashing.md) | 哈希环、虚拟节点、雪崩、应用 | 🌐 | ✅ |
+| 19 | [幂等性设计](19-idempotency.md) | token/唯一约束/状态机/去重表、场景 | 🌐 | ✅ |
+| 20 | [分布式选主](20-leader-election.md) | Leader Election、ZK/etcd/Raft 实现 | 🌐 | ✅ |
 
 ### 五阶段 · 服务治理与通信
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 21 | [RPC 原理](21-rpc.md) | 调用流程、代理/序列化/网络/负载、HTTP vs RPC | 🌐 | ⬜ |
-| 22 | [序列化](22-serialization.md) | JSON/Protobuf/Hessian/Kryo 对比选型 | 🌐 | ⬜ |
-| 23 | [服务注册与发现](23-service-discovery.md) | ZK/Eureka/Nacos/Consul、CP vs AP、健康检查 | 🌐 | ⬜ |
-| 24 | [负载均衡](24-load-balancing.md) | 客户端/服务端、轮询/加权/哈希/最少连接 | 🌐 | ⬜ |
-| 25 | [限流](25-rate-limiting.md) | 令牌桶/漏桶/滑动窗口、单机 vs 分布式、Sentinel | 🌐 | ⬜ |
-| 26 | [熔断与降级](26-circuit-breaker.md) | 熔断状态机、舱壁隔离、降级、Sentinel/Resilience4j | 🌐 | ⬜ |
-| 27 | [分布式链路追踪](27-tracing.md) | traceId/spanId、Dapper 模型、SkyWalking/Zipkin | 🌐 | ⬜ |
-| 28 | [API 网关](28-api-gateway.md) | 路由/鉴权/限流/聚合、Spring Cloud Gateway | 🌐 | ⬜ |
+| 21 | [RPC 原理](21-rpc.md) | 调用流程、代理/序列化/网络/负载、HTTP vs RPC | 🌐 | ✅ |
+| 22 | [序列化](22-serialization.md) | JSON/Protobuf/Hessian/Kryo 对比选型 | 🌐 | ✅ |
+| 23 | [服务注册与发现](23-service-discovery.md) | ZK/Eureka/Nacos/Consul、CP vs AP、健康检查 | 🌐 | ✅ |
+| 24 | [负载均衡](24-load-balancing.md) | 客户端/服务端、轮询/加权/哈希/最少连接 | 🌐 | ✅ |
+| 25 | [限流](25-rate-limiting.md) | 令牌桶/漏桶/滑动窗口、单机 vs 分布式、Sentinel | 🌐 | ✅ |
+| 26 | [熔断与降级](26-circuit-breaker.md) | 熔断状态机、舱壁隔离、降级、Sentinel/Resilience4j | 🌐 | ✅ |
+| 27 | [分布式链路追踪](27-tracing.md) | traceId/spanId、Dapper 模型、SkyWalking/Zipkin | 🌐 | ✅ |
+| 28 | [API 网关](28-api-gateway.md) | 路由/鉴权/限流/聚合、Spring Cloud Gateway | 🌐 | ✅ |
 
 ### 六阶段 · 数据与扩展
 | # | 知识点 | 一句话 | 出处 | 状态 |
 |---|---|---|:--:|:--:|
-| 29 | [分库分表](29-sharding.md) | 垂直/水平、分片键、扩容、跨库 JOIN/事务/分页 | 🌐 | ⬜ |
-| 30 | [分布式缓存与一致性](30-distributed-cache.md) | 多级缓存、缓存一致性、热点治理 | 🌐 | ⬜ |
-| 31 | [ZooKeeper](31-zookeeper.md) | 数据模型、临时/顺序节点、Watcher、四大应用 | 🌐 | ⬜ |
-| 32 | [最终一致性方案与数据同步](32-eventual-consistency.md) | MQ/binlog 订阅/对账/补偿 | 🌐 | ⬜ |
+| 29 | [分库分表](29-sharding.md) | 垂直/水平、分片键、扩容、跨库 JOIN/事务/分页 | 🌐 | ✅ |
+| 30 | [分布式缓存与一致性](30-distributed-cache.md) | 多级缓存、缓存一致性、热点治理 | 🌐 | ✅ |
+| 31 | [ZooKeeper](31-zookeeper.md) | 数据模型、临时/顺序节点、Watcher、四大应用 | 🌐 | ✅ |
+| 32 | [最终一致性方案与数据同步](32-eventual-consistency.md) | MQ/binlog 订阅/对账/补偿 | 🌐 | ✅ |
 
 ---
 
@@ -113,6 +113,6 @@ graph TD
 
 ## 四、进度总表
 
-**共 32 篇** · 已完成 **1** · 待生成 **31**（按需生成，告诉我编号或"继续下一批"）。
+**共 32 篇 · 全部完成 ✅**（六阶段全覆盖：理论/共识复制/事务/组件/治理/数据扩展）。
 
 > 每篇：一句话核心 → 核心原理 → 关键方法/图 → 要点速记 → **高频面试题** → 易错加分。权威出处见各篇顶部。
